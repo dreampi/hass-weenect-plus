@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.2
+- README screenshots use full URLs so they show in the Home Assistant Marketplace.
+
 ## 0.1.1
 - README: Marketplace install badge; GitHub-only install steps hidden in the Marketplace.
 

@@ -18,7 +18,7 @@ current API:
 
 | Sensors | Controls | Diagnostics |
 |:---:|:---:|:---:|
-| <img src="docs/images/sensors.png" alt="Sensors: average and top speed today, collar status, distance today, Weenect zone" width="260"> | <img src="docs/images/configuration.png" alt="Controls: super live, airplane mode on Wi-Fi, flashlight, ring, vibrate, durations and update mode" width="260"> | <img src="docs/images/diagnostic.png" alt="Diagnostics: battery, charging, deep sleep, GSM strength, online, last message, subscription" width="260"> |
+| <img src="https://raw.githubusercontent.com/dreampi/hass-weenect-plus/main/docs/images/sensors.png" alt="Sensors: average and top speed today, collar status, distance today, Weenect zone" width="260"> | <img src="https://raw.githubusercontent.com/dreampi/hass-weenect-plus/main/docs/images/configuration.png" alt="Controls: super live, airplane mode on Wi-Fi, flashlight, ring, vibrate, durations and update mode" width="260"> | <img src="https://raw.githubusercontent.com/dreampi/hass-weenect-plus/main/docs/images/diagnostic.png" alt="Diagnostics: battery, charging, deep sleep, GSM strength, online, last message, subscription" width="260"> |
 
 <!-- ha-marketplace:exclude-start -->
 ## Installation
