@@ -1,0 +1,187 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Sign in with your Weenect account. Draw your dogs' safe zones as geofences in the Weenect app: the escape alarm and other automations use them. Help: [documentation]({docs_url})",
+        "data": {
+          "username": "Email",
+          "password": "Password"
+        },
+        "title": "Weenect Plus"
+      }
+    },
+    "error": {
+      "auth": "Wrong email or password."
+    },
+    "abort": {
+      "already_configured": "This account is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Dog automations",
+        "description": "Settings for the built-in automations. Turn each one on or off with its switch: Escape Alarm and Collar Alerts on each collar, Walk Mode, Battery Saver and Automatic Update Mode on the Weenect Plus device. Everything uses the geofences drawn in the Weenect app.",
+        "data": {
+          "notify_targets": "Phones to notify",
+          "escape_delay": "Escape delay",
+          "false_alarm_seconds": "False-alarm check",
+          "countdown_seconds": "Countdown before the alarm",
+          "escalate_minutes": "Critical alert after",
+          "home_mode": "Update mode at home",
+          "walk_mode": "Update mode on walks",
+          "walk_timeout_minutes": "Walk mode turns off if no dog left within",
+          "offline_alert_minutes": "Collar offline alert after",
+          "low_battery_percent": "Low battery alert at",
+          "map_tile_relay": "Map tile relay (advanced)"
+        },
+        "data_description": {
+          "notify_targets": "Leave empty to notify every phone with the Home Assistant app.",
+          "escape_delay": "How long a dog must be outside every Weenect geofence before it counts as escaped. Stops GPS jitter at the edge setting off the alarm.",
+          "false_alarm_seconds": "Super live starts at once; phones are only told if the dog is still out after this.",
+          "countdown_seconds": "Time to tap \"Out with dogs\" on the notification before the collar starts ringing and buzzing.",
+          "escalate_minutes": "If a dog is still out after this long, send a critical alert that sounds even on silent. 0 = off.",
+          "walk_timeout_minutes": "Walk Mode also turns off 2 minutes after every dog is back inside a geofence.",
+          "low_battery_percent": "0 = off.",
+          "map_tile_relay": "Serve cached OpenStreetMap tiles at /api/weenect_plus/tiles for custom map cards on networks that block OSM. Leave off unless you need it."
+        }
+      }
+    }
+  },
+  "services": {
+    "set_update_interval": {
+      "name": "Set Update Intervall",
+      "description": "Changes the rate in which the tracker updates its location",
+      "fields": {
+        "update_interval": {
+          "name": "Update Interval",
+          "description": "\"0S\" disables tracking"
+        },
+        "entity_id": {
+          "name": "Entity",
+          "description": "The tracker"
+        }
+      }
+    },
+    "activate_super_live": {
+      "name": "Activate super live",
+      "description": "Live tracking for a set time.",
+      "fields": {
+        "duration": {
+          "name": "Duration (minutes)",
+          "description": "How long super live runs. Defaults to the collar's Super Live Duration setting."
+        }
+      }
+    },
+    "refresh_location": {
+      "name": "Refresh Location",
+      "description": "Send a request to the tracker to refresh its location",
+      "fields": {
+        "entity_id": {
+          "name": "Entity",
+          "description": "The tracker"
+        }
+      }
+    },
+    "ring": {
+      "name": "Ring",
+      "description": "Ring the collar.",
+      "fields": {
+        "duration": {
+          "name": "Duration (seconds)",
+          "description": "How long to ring. Defaults to the collar's Ring Duration setting."
+        }
+      }
+    },
+    "vibrate": {
+      "name": "Vibrate",
+      "description": "Vibrate the collar.",
+      "fields": {
+        "duration": {
+          "name": "Duration (seconds)",
+          "description": "How long to vibrate. Defaults to the collar's Vibrate Duration setting."
+        }
+      }
+    },
+    "stop_ring": {
+      "name": "Stop ring",
+      "description": "Stop the collar ringing."
+    },
+    "stop_vibrate": {
+      "name": "Stop vibrate",
+      "description": "Stop the collar vibrating."
+    },
+    "flashlight": {
+      "name": "Flashlight",
+      "description": "Turn on the collar light.",
+      "fields": {
+        "duration": {
+          "name": "Duration (minutes)",
+          "description": "How long the light stays on. Defaults to the collar's Flashlight Duration setting."
+        },
+        "mode": {
+          "name": "Mode",
+          "description": "Flashing or steady. Defaults to the collar's Flashlight Mode setting."
+        }
+      }
+    },
+    "flashlight_off": {
+      "name": "Flashlight off",
+      "description": "Turn off the collar light."
+    },
+    "stop_super_live": {
+      "name": "Stop super live",
+      "description": "End super live tracking."
+    },
+    "add_geofence": {
+      "name": "Add Weenect geofence",
+      "description": "Create a circular geofence on the collar. Weenect alerts on it by itself, even when Home Assistant is down.",
+      "fields": {
+        "name": {
+          "name": "Name",
+          "description": "Geofence name."
+        },
+        "latitude": {
+          "name": "Latitude",
+          "description": "Centre latitude."
+        },
+        "longitude": {
+          "name": "Longitude",
+          "description": "Centre longitude."
+        },
+        "radius": {
+          "name": "Radius",
+          "description": "Radius in metres (50–5000)."
+        },
+        "alerts": {
+          "name": "Alerts",
+          "description": "When Weenect notifies you."
+        },
+        "address": {
+          "name": "Address",
+          "description": "Label shown in the Weenect app (defaults to the name)."
+        }
+      }
+    },
+    "remove_geofence": {
+      "name": "Remove Weenect geofence",
+      "description": "Delete a Weenect geofence from the collar.",
+      "fields": {
+        "name": {
+          "name": "Name",
+          "description": "Geofence name (or id)."
+        }
+      }
+    }
+  },
+  "selector": {
+    "update_mode": {
+      "options": {
+        "active_plus": "Active+ (10 s)",
+        "active": "Active (30 s)",
+        "smart": "Smart (1 min, when moving)",
+        "eco": "Eco (5 min)"
+      }
+    }
+  }
+}

@@ -1,0 +1,892 @@
+{
+ "1001": {
+  "activation_date": "2026-10-24T10:58:54.275515",
+  "activation_result": null,
+  "active": true,
+  "area_appli_notification": true,
+  "area_mail_notification": false,
+  "area_sms_notification": false,
+  "battery_appli_notification": true,
+  "battery_charged": 2,
+  "battery_mail_notification": false,
+  "battery_sms_notification": false,
+  "battery_threshold": 30,
+  "button_appli_notification": true,
+  "button_mail_notification": false,
+  "button_sms_notification": false,
+  "buttons": [
+   {
+    "active": false,
+    "id": 5000,
+    "message": "",
+    "name": null,
+    "number": 0,
+    "tracker_id": 1001
+   },
+   {
+    "active": false,
+    "id": 5001,
+    "message": "",
+    "name": null,
+    "number": 0,
+    "tracker_id": 1001
+   },
+   {
+    "active": false,
+    "id": 5002,
+    "message": "",
+    "name": null,
+    "number": 0,
+    "tracker_id": 1001
+   }
+  ],
+  "call_directly": false,
+  "call_low_threshold": 420,
+  "call_max_threshold": 600,
+  "call_notification": 0,
+  "call_usage": 0,
+  "color": "b64490",
+  "creation_date": "2026-10-24T10:58:54.279128",
+  "enable_ai": false,
+  "enable_ai_spec": "",
+  "enable_deep_sleep_wifi": true,
+  "expiration_date": "2027-11-24T11:00:32.547144",
+  "features": [
+   "activity_tracking",
+   "has_flash",
+   "has_flash_stop",
+   "has_wifi",
+   "limited_buttons",
+   "mode_gsensor",
+   "mode_selection",
+   "ringing",
+   "ringing_stop",
+   "super_tracking",
+   "super_tracking_interval_1",
+   "super_tracking_stop",
+   "vibrate",
+   "vibrate_sequence",
+   "vibrate_stop"
+  ],
+  "firmware": "animal",
+  "first_connection_date": "2026-10-24T11:09:00.565086",
+  "force_subscription": false,
+  "freq_mode": "1M",
+  "geofence_mode": "none",
+  "geofence_number": 0,
+  "geofences": [
+   {
+    "address": "redacted",
+    "id": 713309,
+    "name": "The Home",
+    "notifications": false,
+    "shape": {
+     "type": "polygon",
+     "vertices": [
+      {
+       "latitude": 48.8504086,
+       "longitude": 2.3501036
+      },
+      {
+       "latitude": 48.8498034,
+       "longitude": 2.3504667
+      },
+      {
+       "latitude": 48.8493511,
+       "longitude": 2.3507451
+      },
+      {
+       "latitude": 48.8492152,
+       "longitude": 2.3500738
+      },
+      {
+       "latitude": 48.8497015,
+       "longitude": 2.349758
+      },
+      {
+       "latitude": 48.8502903,
+       "longitude": 2.3494138
+      }
+     ]
+    },
+    "triggered_actions": null,
+    "zone_type": "safety"
+   }
+  ],
+  "gsensor_conf": "5,8,50,3,8",
+  "had_subscription": false,
+  "has_activity_tracking": false,
+  "icon": "paw",
+  "id": 1001,
+  "imei": 0,
+  "keep_alive_interval": 300,
+  "last_change": null,
+  "last_freq_mode": "1M",
+  "last_request": null,
+  "last_sensor_mode": "normal",
+  "mail_contacts": [
+   {
+    "id": 5003,
+    "mail": "redacted",
+    "number": 0,
+    "tracker_id": 1001
+   }
+  ],
+  "md_conf": "120S,40",
+  "mode": "smart",
+  "ms_conf": "002M",
+  "name": "Rex Test",
+  "nb_geofence_out": 0,
+  "need_upgrade": false,
+  "network_priority": null,
+  "position": [
+   {
+    "accuracy_color": "yellow",
+    "accuracy_state": "MEDIUM",
+    "accuracy_text": "The GPS accuracy is currently average, there is a 16m margin of error on the tracker's position.",
+    "battery": 84,
+    "battery_color": "green",
+    "battery_state": "GOOD",
+    "battery_text": "The battery has a good charge.",
+    "cellid": "23415-0083-1F61",
+    "charging": null,
+    "confidence": null,
+    "date_deepsleep_end": null,
+    "date_server": "2026-12-23T11:19:49+00:00",
+    "date_tracker": "2026-12-23T10:34:22+00:00",
+    "direction": 0,
+    "geofence_name": null,
+    "gsm": 17,
+    "gsm_color": "green",
+    "gsm_state": "GOOD",
+    "gsm_text": "The GSM network is currently very good.",
+    "id": "redacted",
+    "is_in_deep_sleep": false,
+    "is_online": true,
+    "last_message": "2026-12-23T11:19:49+00:00",
+    "latitude": 48.8497752,
+    "longitude": 2.3500444,
+    "mcc": 0,
+    "metric_system": "miles",
+    "mnc": 0,
+    "off_reason": null,
+    "original_battery": 0,
+    "pdop": null,
+    "radius": 16,
+    "radius_converted": 17,
+    "satellites": 0,
+    "sensor_status": "not_defined",
+    "server_date": "2026-12-23T11:19:49+00:00",
+    "speed": null,
+    "tracker_date": "2026-12-23T10:34:22+00:00",
+    "type": "CMD-X",
+    "valid_signal": true,
+    "wifi_zone_id": 0,
+    "wifi_zone_id_exited": 0
+   }
+  ],
+  "remaining_days": 335,
+  "report_appli_notification": true,
+  "report_mail_notification": false,
+  "report_sms_notification": false,
+  "retailer_id": 1,
+  "sensor_mode": "",
+  "sim": "redacted",
+  "sms_contacts": [
+   {
+    "id": 5004,
+    "number": 0,
+    "phone": "redacted",
+    "tracker_id": 1001
+   }
+  ],
+  "sos_appli_notification": false,
+  "sos_mail_notification": false,
+  "sos_mode": "full-sos",
+  "sos_phone": "redacted",
+  "sos_sms_notification": false,
+  "spy_sos": false,
+  "subscription": {
+   "amount": 8000,
+   "amount_gbp": 0,
+   "cancel_explanation": null,
+   "cancel_reason": null,
+   "canceled_at": null,
+   "card_pan": null,
+   "created_at": "2026-10-24T11:00:32.540895",
+   "currency": "GBP",
+   "end_date_of_under_commitment_period": null,
+   "id": 519032,
+   "is_cancelled_because_of_subscription_payment_error": false,
+   "is_under_commitment_period": false,
+   "is_under_notice_period": "NONE",
+   "max_tracker_nb": 1,
+   "next_charge_at": "2027-11-24T11:00:32.547144",
+   "offer_id": 0,
+   "offer_type": "subscription",
+   "options": [
+    {
+     "activated": true,
+     "activation_date": "2026-10-24T11:00:32.604063",
+     "amount": 399,
+     "cancel_date": null,
+     "cancel_reason": null,
+     "code": "warranty",
+     "created_at": "2026-10-24T11:00:32.599390",
+     "currency": "GBP",
+     "id": 5005,
+     "is_running": true,
+     "next_charge_at": "2026-12-24T11:00:32.604012",
+     "sms": 0,
+     "subscription_id": 519032,
+     "updated_at": "2026-11-24T00:33:22.375326",
+     "user_id": 0
+    },
+    {
+     "activated": true,
+     "activation_date": null,
+     "amount": 0,
+     "cancel_date": null,
+     "cancel_reason": null,
+     "code": "sms",
+     "created_at": "2026-12-23T11:24:02.717317",
+     "currency": "EUR",
+     "id": 5006,
+     "is_running": true,
+     "next_charge_at": "2026-01-23T11:24:02.712232",
+     "sms": 0,
+     "subscription_id": 519032,
+     "updated_at": "2026-12-23T11:24:02.717319",
+     "user_id": 0
+    },
+    {
+     "activated": true,
+     "activation_date": null,
+     "amount": 0,
+     "cancel_date": null,
+     "cancel_reason": null,
+     "code": "premium_map",
+     "created_at": "2026-12-23T11:24:02.717321",
+     "currency": "EUR",
+     "id": 5007,
+     "is_running": true,
+     "next_charge_at": "2026-01-23T11:24:02.712342",
+     "sms": 0,
+     "subscription_id": 519032,
+     "updated_at": "2026-12-23T11:24:02.717323",
+     "user_id": 0
+    }
+   ],
+   "payment_mean": null,
+   "period": 12,
+   "renewal_at": null,
+   "site": "weenect_gbp",
+   "status": "active",
+   "trackers": [
+    1001
+   ],
+   "updated_at": "2026-11-24T00:33:22.338015",
+   "user_id": 536776
+  },
+  "timezone": "Etc/UTC",
+  "type": "animaldog",
+  "url_picture": "redacted",
+  "user": {
+   "account_option_offers": [
+    {
+     "code": "premium_pack",
+     "created_at": "2022-09-05T20:46:12.810371",
+     "id": 21,
+     "price_offer": {
+      "code": "premium_pack",
+      "de": {
+       "amount": 299,
+       "currency": "EUR"
+      },
+      "en": {
+       "amount": 290,
+       "currency": "GBP"
+      },
+      "es": {
+       "amount": 299,
+       "currency": "EUR"
+      },
+      "fr": {
+       "amount": 299,
+       "currency": "EUR"
+      },
+      "id": 8,
+      "it": {
+       "amount": 299,
+       "currency": "EUR"
+      },
+      "nl": {
+       "amount": 299,
+       "currency": "EUR"
+      }
+     },
+     "site": "weenect",
+     "sms": 40,
+     "updated_at": "2022-09-05T20:46:12.810371"
+    }
+   ],
+   "account_options": [
+    {
+     "activated": true,
+     "activation_date": "2026-10-24T11:00:32.586503",
+     "amount": 299,
+     "cancel_date": null,
+     "cancel_reason": null,
+     "code": "premium_pack",
+     "created_at": "2026-10-24T11:00:32.577747",
+     "currency": "GBP",
+     "id": 5008,
+     "is_running": true,
+     "next_charge_at": "2026-12-24T11:00:32.586464",
+     "sms": 40,
+     "subscription_id": 0,
+     "updated_at": "2026-11-24T00:33:22.375322",
+     "user_id": 536776
+    }
+   ],
+   "address": "redacted",
+   "city": "redacted",
+   "connection_date": "2026-12-23T11:24:02.589339",
+   "contact_mail": "redacted",
+   "country": "GB",
+   "creation_date": "2026-10-22T15:44:33.229781",
+   "default_payment_mean": {
+    "bank_account": null,
+    "card_expiry": "2028-05-31T23:59:59",
+    "card_pan": "XXXXXXXXXXXX5762",
+    "count_option_payment_error": 0,
+    "count_subscription_payment_error": 0,
+    "country": "GB",
+    "created_at": "2026-10-24T11:10:25.977978",
+    "customer_id": "cus_VV2l93PvswIavq",
+    "has_card_expired": false,
+    "has_insufficient_funds": false,
+    "id": 793823,
+    "ipaddress": null,
+    "is_activated": null,
+    "payment_additional_id": null,
+    "payment_id": "pm_1UU2qALIKqgzIIGYULWg6XV1",
+    "payment_mean": "stripe",
+    "payment_product": "mastercard",
+    "updated_at": "2026-10-24T11:10:25.977983",
+    "user_id": 536776
+   },
+   "disable_history": false,
+   "emailpref": null,
+   "firstname": "redacted",
+   "id": 536776,
+   "is_admin": false,
+   "is_b2b": false,
+   "is_premium": true,
+   "is_security": false,
+   "language": "en",
+   "last_connection_date": "2026-12-23T11:24:02.006318",
+   "lastname": "redacted",
+   "mail": "redacted",
+   "mail_pref": {
+    "company_news": true,
+    "new_features": true,
+    "offers": true,
+    "surveys_and_tests": true
+   },
+   "need_subscription": true,
+   "optin": false,
+   "phone": "redacted",
+   "postal_code": "redacted",
+   "preferred_metric_system": "miles",
+   "review_link": "https://uk.trustpilot.com/evaluate-link/ec3de8b0b2fbbd0fe3556dbdee80e1bb",
+   "role_retailer_id": 0,
+   "role_site": null,
+   "short_code": null,
+   "site": "weenect",
+   "sms": 40,
+   "user_notation": {
+    "amazon_review_link": "",
+    "created_at": "Thu, 22 Oct 2026 15:50:18 -0000",
+    "id": 474764,
+    "notation_in_app": null,
+    "trustpilot_product_review_link": "",
+    "trustpilot_service_review_link": "https://uk.trustpilot.com/evaluate-link/ec3de8b0b2fbbd0fe3556dbdee80e1bb",
+    "updated_at": "Thu, 22 Oct 2026 15:50:18 -0000",
+    "user_id": 536776
+   },
+   "valid": null,
+   "white_label": {
+    "code": "UNKNOWN",
+    "display_header": false,
+    "display_logo": false,
+    "display_splashscreen": false,
+    "logo": null,
+    "logo_header": null,
+    "logo_splashscreen": null,
+    "name": "unknown"
+   }
+  },
+  "valid_signal": true,
+  "warranty_end": "2028-10-23T10:58:54.275515",
+  "warranty_start": "2026-10-24T10:58:54.275515",
+  "wifi_zone_appli_notification": false,
+  "wifi_zone_mail_notification": false,
+  "wifi_zone_sms_notification": false,
+  "wifi_zones": [
+   {
+    "active": true,
+    "id": 256884,
+    "latitude": 48.8499962,
+    "longitude": 2.3499941,
+    "name": "Weenect",
+    "radius": 15
+   }
+  ]
+ },
+ "1002": {
+  "activation_date": "2026-10-24T11:07:43.221461",
+  "activation_result": null,
+  "active": true,
+  "area_appli_notification": true,
+  "area_mail_notification": false,
+  "area_sms_notification": false,
+  "battery_appli_notification": true,
+  "battery_charged": 2,
+  "battery_mail_notification": false,
+  "battery_sms_notification": false,
+  "battery_threshold": 30,
+  "button_appli_notification": true,
+  "button_mail_notification": false,
+  "button_sms_notification": false,
+  "buttons": [
+   {
+    "active": false,
+    "id": 5009,
+    "message": "",
+    "name": null,
+    "number": 0,
+    "tracker_id": 1002
+   },
+   {
+    "active": false,
+    "id": 5010,
+    "message": "",
+    "name": null,
+    "number": 0,
+    "tracker_id": 1002
+   },
+   {
+    "active": false,
+    "id": 5011,
+    "message": "",
+    "name": null,
+    "number": 0,
+    "tracker_id": 1002
+   }
+  ],
+  "call_directly": false,
+  "call_low_threshold": 420,
+  "call_max_threshold": 600,
+  "call_notification": 0,
+  "call_usage": 0,
+  "color": "b64490",
+  "creation_date": "2026-10-24T11:07:43.225475",
+  "enable_ai": false,
+  "enable_ai_spec": "",
+  "enable_deep_sleep_wifi": false,
+  "expiration_date": "2027-10-24T11:10:26.000502",
+  "features": [
+   "activity_tracking",
+   "has_flash",
+   "has_flash_stop",
+   "has_wifi",
+   "limited_buttons",
+   "mode_gsensor",
+   "mode_selection",
+   "ringing",
+   "ringing_stop",
+   "super_tracking",
+   "super_tracking_interval_1",
+   "super_tracking_stop",
+   "vibrate",
+   "vibrate_sequence",
+   "vibrate_stop"
+  ],
+  "firmware": "animal",
+  "first_connection_date": "2026-10-24T11:10:00.687902",
+  "force_subscription": false,
+  "freq_mode": "1M",
+  "geofence_mode": "none",
+  "geofence_number": 0,
+  "geofences": [
+   {
+    "address": "redacted",
+    "id": 713307,
+    "name": "The Home",
+    "notifications": false,
+    "shape": {
+     "type": "polygon",
+     "vertices": [
+      {
+       "latitude": 48.8504457,
+       "longitude": 2.3500797
+      },
+      {
+       "latitude": 48.849947,
+       "longitude": 2.3504462
+      },
+      {
+       "latitude": 48.8493974,
+       "longitude": 2.3508119
+      },
+      {
+       "latitude": 48.8492564,
+       "longitude": 2.3501259
+      },
+      {
+       "latitude": 48.8498001,
+       "longitude": 2.3497418
+      },
+      {
+       "latitude": 48.8503025,
+       "longitude": 2.3493977
+      }
+     ]
+    },
+    "triggered_actions": null,
+    "zone_type": "safety"
+   }
+  ],
+  "gsensor_conf": "5,8,50,3,8",
+  "had_subscription": false,
+  "has_activity_tracking": false,
+  "icon": "paw",
+  "id": 1002,
+  "imei": 0,
+  "keep_alive_interval": 300,
+  "last_change": null,
+  "last_freq_mode": "1M",
+  "last_request": null,
+  "last_sensor_mode": "normal",
+  "mail_contacts": [
+   {
+    "id": 5012,
+    "mail": "redacted",
+    "number": 0,
+    "tracker_id": 1002
+   }
+  ],
+  "md_conf": "120S,40",
+  "mode": "smart",
+  "ms_conf": "002M",
+  "name": "Bella Test",
+  "nb_geofence_out": 0,
+  "need_upgrade": false,
+  "network_priority": null,
+  "position": [
+   {
+    "accuracy_color": "green",
+    "accuracy_state": "GOOD",
+    "accuracy_text": "GPS accuracy is optimal!",
+    "battery": 94,
+    "battery_color": "green",
+    "battery_state": "GOOD",
+    "battery_text": "The battery has a good charge.",
+    "cellid": "23415-0083-1F60",
+    "charging": null,
+    "confidence": null,
+    "date_deepsleep_end": null,
+    "date_server": "2026-12-23T11:20:14+00:00",
+    "date_tracker": "2026-12-23T09:53:54+00:00",
+    "direction": 0,
+    "geofence_name": null,
+    "gsm": 19,
+    "gsm_color": "green",
+    "gsm_state": "GOOD",
+    "gsm_text": "The GSM network is currently very good.",
+    "id": "0e4fe32481cfb885e6a28eda712e939f865ffea17ffcd796532ab8731e0fd338",
+    "is_in_deep_sleep": false,
+    "is_online": true,
+    "last_message": "2026-12-23T11:20:14+00:00",
+    "latitude": 48.8497785,
+    "longitude": 2.3500433,
+    "mcc": 0,
+    "metric_system": "miles",
+    "mnc": 0,
+    "off_reason": null,
+    "original_battery": 0,
+    "pdop": null,
+    "radius": 15,
+    "radius_converted": 16,
+    "satellites": 0,
+    "sensor_status": "not_defined",
+    "server_date": "2026-12-23T11:20:14+00:00",
+    "speed": null,
+    "tracker_date": "2026-12-23T09:53:54+00:00",
+    "type": "CMD-X",
+    "valid_signal": true,
+    "wifi_zone_id": 0,
+    "wifi_zone_id_exited": 0
+   }
+  ],
+  "remaining_days": 304,
+  "report_appli_notification": true,
+  "report_mail_notification": false,
+  "report_sms_notification": false,
+  "retailer_id": 1,
+  "sensor_mode": "",
+  "sim": "redacted",
+  "sms_contacts": [
+   {
+    "id": 5013,
+    "number": 0,
+    "phone": "redacted",
+    "tracker_id": 1002
+   }
+  ],
+  "sos_appli_notification": false,
+  "sos_mail_notification": false,
+  "sos_mode": "full-sos",
+  "sos_phone": "redacted",
+  "sos_sms_notification": false,
+  "spy_sos": false,
+  "subscription": {
+   "amount": 8000,
+   "amount_gbp": 0,
+   "cancel_explanation": null,
+   "cancel_reason": null,
+   "canceled_at": null,
+   "card_pan": null,
+   "created_at": "2026-10-24T11:10:25.992905",
+   "currency": "GBP",
+   "end_date_of_under_commitment_period": null,
+   "id": 519040,
+   "is_cancelled_because_of_subscription_payment_error": false,
+   "is_under_commitment_period": false,
+   "is_under_notice_period": "NONE",
+   "max_tracker_nb": 1,
+   "next_charge_at": "2027-10-24T11:10:26.000502",
+   "offer_id": 0,
+   "offer_type": "subscription",
+   "options": [
+    {
+     "activated": true,
+     "activation_date": "2026-10-24T11:10:26.035000",
+     "amount": 399,
+     "cancel_date": null,
+     "cancel_reason": null,
+     "code": "warranty",
+     "created_at": "2026-10-24T11:10:26.028373",
+     "currency": "GBP",
+     "id": 5014,
+     "is_running": true,
+     "next_charge_at": "2026-12-24T11:10:26.034954",
+     "sms": 0,
+     "subscription_id": 519040,
+     "updated_at": "2026-11-24T00:33:22.375327",
+     "user_id": 0
+    },
+    {
+     "activated": true,
+     "activation_date": null,
+     "amount": 0,
+     "cancel_date": null,
+     "cancel_reason": null,
+     "code": "sms",
+     "created_at": "2026-12-23T11:24:02.724687",
+     "currency": "EUR",
+     "id": 5015,
+     "is_running": true,
+     "next_charge_at": "2026-01-23T11:24:02.716127",
+     "sms": 0,
+     "subscription_id": 519040,
+     "updated_at": "2026-12-23T11:24:02.724691",
+     "user_id": 0
+    },
+    {
+     "activated": true,
+     "activation_date": null,
+     "amount": 0,
+     "cancel_date": null,
+     "cancel_reason": null,
+     "code": "premium_map",
+     "created_at": "2026-12-23T11:24:02.724693",
+     "currency": "EUR",
+     "id": 5016,
+     "is_running": true,
+     "next_charge_at": "2026-01-23T11:24:02.716227",
+     "sms": 0,
+     "subscription_id": 519040,
+     "updated_at": "2026-12-23T11:24:02.724694",
+     "user_id": 0
+    }
+   ],
+   "payment_mean": null,
+   "period": 12,
+   "renewal_at": null,
+   "site": "weenect_gbp",
+   "status": "active",
+   "trackers": [
+    1002
+   ],
+   "updated_at": "2026-10-24T11:10:26.004431",
+   "user_id": 536776
+  },
+  "timezone": "Etc/UTC",
+  "type": "animaldog",
+  "url_picture": "redacted",
+  "user": {
+   "account_option_offers": [
+    {
+     "code": "premium_pack",
+     "created_at": "2022-09-05T20:46:12.810371",
+     "id": 21,
+     "price_offer": {
+      "code": "premium_pack",
+      "de": {
+       "amount": 299,
+       "currency": "EUR"
+      },
+      "en": {
+       "amount": 290,
+       "currency": "GBP"
+      },
+      "es": {
+       "amount": 299,
+       "currency": "EUR"
+      },
+      "fr": {
+       "amount": 299,
+       "currency": "EUR"
+      },
+      "id": 8,
+      "it": {
+       "amount": 299,
+       "currency": "EUR"
+      },
+      "nl": {
+       "amount": 299,
+       "currency": "EUR"
+      }
+     },
+     "site": "weenect",
+     "sms": 40,
+     "updated_at": "2022-09-05T20:46:12.810371"
+    }
+   ],
+   "account_options": [
+    {
+     "activated": true,
+     "activation_date": "2026-10-24T11:00:32.586503",
+     "amount": 299,
+     "cancel_date": null,
+     "cancel_reason": null,
+     "code": "premium_pack",
+     "created_at": "2026-10-24T11:00:32.577747",
+     "currency": "GBP",
+     "id": 5008,
+     "is_running": true,
+     "next_charge_at": "2026-12-24T11:00:32.586464",
+     "sms": 40,
+     "subscription_id": 0,
+     "updated_at": "2026-11-24T00:33:22.375322",
+     "user_id": 536776
+    }
+   ],
+   "address": "redacted",
+   "city": "redacted",
+   "connection_date": "2026-12-23T11:24:02.589339",
+   "contact_mail": "redacted",
+   "country": "GB",
+   "creation_date": "2026-10-22T15:44:33.229781",
+   "default_payment_mean": {
+    "bank_account": null,
+    "card_expiry": "2028-05-31T23:59:59",
+    "card_pan": "XXXXXXXXXXXX5762",
+    "count_option_payment_error": 0,
+    "count_subscription_payment_error": 0,
+    "country": "GB",
+    "created_at": "2026-10-24T11:10:25.977978",
+    "customer_id": "cus_VV2l93PvswIavq",
+    "has_card_expired": false,
+    "has_insufficient_funds": false,
+    "id": 793823,
+    "ipaddress": null,
+    "is_activated": null,
+    "payment_additional_id": null,
+    "payment_id": "pm_1UU2qALIKqgzIIGYULWg6XV1",
+    "payment_mean": "stripe",
+    "payment_product": "mastercard",
+    "updated_at": "2026-10-24T11:10:25.977983",
+    "user_id": 536776
+   },
+   "disable_history": false,
+   "emailpref": null,
+   "firstname": "redacted",
+   "id": 536776,
+   "is_admin": false,
+   "is_b2b": false,
+   "is_premium": true,
+   "is_security": false,
+   "language": "en",
+   "last_connection_date": "2026-12-23T11:24:02.006318",
+   "lastname": "redacted",
+   "mail": "redacted",
+   "mail_pref": {
+    "company_news": true,
+    "new_features": true,
+    "offers": true,
+    "surveys_and_tests": true
+   },
+   "need_subscription": true,
+   "optin": false,
+   "phone": "redacted",
+   "postal_code": "redacted",
+   "preferred_metric_system": "miles",
+   "review_link": "https://uk.trustpilot.com/evaluate-link/ec3de8b0b2fbbd0fe3556dbdee80e1bb",
+   "role_retailer_id": 0,
+   "role_site": null,
+   "short_code": null,
+   "site": "weenect",
+   "sms": 40,
+   "user_notation": {
+    "amazon_review_link": "",
+    "created_at": "Thu, 22 Oct 2026 15:50:18 -0000",
+    "id": 474764,
+    "notation_in_app": null,
+    "trustpilot_product_review_link": "",
+    "trustpilot_service_review_link": "https://uk.trustpilot.com/evaluate-link/ec3de8b0b2fbbd0fe3556dbdee80e1bb",
+    "updated_at": "Thu, 22 Oct 2026 15:50:18 -0000",
+    "user_id": 536776
+   },
+   "valid": null,
+   "white_label": {
+    "code": "UNKNOWN",
+    "display_header": false,
+    "display_logo": false,
+    "display_splashscreen": false,
+    "logo": null,
+    "logo_header": null,
+    "logo_splashscreen": null,
+    "name": "unknown"
+   }
+  },
+  "valid_signal": true,
+  "warranty_end": "2028-10-23T11:07:43.221461",
+  "warranty_start": "2026-10-24T11:07:43.221461",
+  "wifi_zone_appli_notification": false,
+  "wifi_zone_mail_notification": false,
+  "wifi_zone_sms_notification": false,
+  "wifi_zones": [
+   {
+    "active": true,
+    "id": 256882,
+    "latitude": 48.8500082,
+    "longitude": 2.3499977,
+    "name": "Weenect",
+    "radius": 15
+   }
+  ]
+ }
+}

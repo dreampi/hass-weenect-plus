@@ -1,0 +1,16 @@
+# Changelog
+
+## 0.1.0
+First release of Weenect Plus, based on hass-weenect 5.1.x by @eifinger.
+
+- Uses Weenect's v5 API, with a live event stream and a slow safety poll; request budgeting avoids HTTP 429 lockouts.
+- Built-in dog automations, each with an on/off switch: Escape Alarm, Collar Alerts, Walk Mode, Battery Saver and
+  Automatic Update Mode. All are driven by the geofences set up in the Weenect app.
+- New entities:
+  - Escaped, Weenect Zone and Collar Status
+  - Distance, Top Speed and Average Speed Today
+  - Airplane Mode on Wi-Fi
+  - Weenect notification settings
+  - Alert Contacts
+  - Ring / Vibrate / Flashlight / Super Live buttons, with durations
+- Walk tracks API at `/api/weenect_plus/track/<id>`, plus an optional map tile relay.

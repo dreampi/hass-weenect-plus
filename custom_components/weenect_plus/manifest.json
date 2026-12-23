@@ -1,0 +1,26 @@
+{
+  "domain": "weenect_plus",
+  "name": "Weenect Plus",
+  "codeowners": [
+    "@OWNER"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http"
+  ],
+  "documentation": "https://github.com/OWNER/hass-weenect-plus",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/OWNER/hass-weenect-plus/issues",
+  "loggers": [
+    "aioweenect",
+    "custom_components.weenect_plus"
+  ],
+  "requirements": [
+    "aioweenect==1.1.7"
+  ],
+  "version": "0.1.0",
+  "after_dependencies": [
+    "mobile_app",
+    "notify"
+  ]
+}
