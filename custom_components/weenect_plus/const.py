@@ -7,7 +7,7 @@ from homeassistant.const import Platform
 # Base component constants
 NAME = "Weenect Plus"
 DOMAIN = "weenect_plus"
-VERSION = "0.1.2"
+VERSION = "0.1.3"
 ATTRIBUTION = "Data provided by https://my.weenect.com/"
 REPO_URL = "https://github.com/dreampi/hass-weenect-plus"
 ISSUE_URL = f"{REPO_URL}/issues"
@@ -59,6 +59,7 @@ CONF_UPDATE_RATE = "update_rate"
 
 # Built-in dog automations (options flow); every automation also has an on/off switch
 CONF_NOTIFY_TARGETS = "notify_targets"          # notify services; empty = every phone with the HA app
+CONF_NOTIFY_URL = "notify_url"                  # dashboard path opened when a notification is tapped
 CONF_ESCAPE_DELAY = "escape_delay"              # s outside the geofences before a dog counts as escaped
 CONF_FALSE_ALARM = "false_alarm_seconds"        # super live first; tell people only if still out after this
 CONF_COUNTDOWN = "countdown_seconds"            # notification -> ring/buzz loop
@@ -71,6 +72,7 @@ CONF_LOW_BATTERY = "low_battery_percent"        # notify once when the battery d
 CONF_TILE_RELAY = "map_tile_relay"              # serve cached OSM tiles at /api/weenect_plus/tiles (for map cards)
 DEFAULT_OPTIONS = {
     CONF_NOTIFY_TARGETS: [],
+    CONF_NOTIFY_URL: "",
     CONF_ESCAPE_DELAY: 15,
     CONF_FALSE_ALARM: 30,
     CONF_COUNTDOWN: 60,

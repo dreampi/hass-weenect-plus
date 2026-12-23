@@ -33,7 +33,8 @@
           "walk_timeout_minutes": "Walk mode turns off if no dog left within",
           "offline_alert_minutes": "Collar offline alert after",
           "low_battery_percent": "Low battery alert at",
-          "map_tile_relay": "Map tile relay (advanced)"
+          "map_tile_relay": "Map tile relay (advanced)",
+          "notify_url": "Dashboard to open from notifications"
         },
         "data_description": {
           "notify_targets": "Leave empty to notify every phone with the Home Assistant app.",
@@ -43,7 +44,8 @@
           "escalate_minutes": "If a dog is still out after this long, send a critical alert that sounds even on silent. 0 = off.",
           "walk_timeout_minutes": "Walk Mode also turns off 2 minutes after every dog is back inside a geofence.",
           "low_battery_percent": "0 = off.",
-          "map_tile_relay": "Serve cached OpenStreetMap tiles at /api/weenect_plus/tiles for custom map cards on networks that block OSM. Leave off unless you need it."
+          "map_tile_relay": "Serve cached OpenStreetMap tiles at /api/weenect_plus/tiles for custom map cards on networks that block OSM. Leave off unless you need it.",
+          "notify_url": "Path opened when a notification is tapped, e.g. /lovelace/dogs. Leave empty to just open the app."
         }
       }
     }

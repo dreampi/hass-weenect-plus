@@ -42,7 +42,7 @@ async def test_options_flow(hass, setup):
         result = await hass.config_entries.options.async_configure(
             result["flow_id"],
             {
-                "notify_targets": ["notify.mobile_app_test_phone"], "escape_delay": 20, "false_alarm_seconds": 45,
+                "notify_targets": ["notify.mobile_app_test_phone"], "notify_url": "/map/map", "escape_delay": 20, "false_alarm_seconds": 45,
                 "countdown_seconds": 60, "escalate_minutes": 10, "home_mode": "smart", "walk_mode": "active",
                 "walk_timeout_minutes": 30, "offline_alert_minutes": 5, "low_battery_percent": 20,
                 "map_tile_relay": False,
@@ -50,4 +50,5 @@ async def test_options_flow(hass, setup):
         )
     assert result["type"] is FlowResultType.CREATE_ENTRY
     assert entry.options["escape_delay"] == 20
+    assert entry.options["notify_url"] == "/map/map"
     assert hass.data[DOMAIN][entry.entry_id].automations.notify_targets() == ["mobile_app_test_phone"]

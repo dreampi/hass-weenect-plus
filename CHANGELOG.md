@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.3
+- New setting: dashboard to open when a notification is tapped.
+
 ## 0.1.2
 - README screenshots use full URLs so they show in the Home Assistant Marketplace.
 

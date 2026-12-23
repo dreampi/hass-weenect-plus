@@ -39,6 +39,7 @@ from .const import (
     CONF_HOME_MODE,
     CONF_LOW_BATTERY,
     CONF_NOTIFY_TARGETS,
+    CONF_NOTIFY_URL,
     CONF_OFFLINE_MINUTES,
     CONF_WALK_MODE,
     CONF_WALK_TIMEOUT,
@@ -481,6 +482,8 @@ class DogAutomations:
     def _notify(self, title: str, message: str, tag: str, urgent: bool = False, critical: bool = False,
                 actions: list[dict] | None = None) -> None:
         data: dict[str, Any] = {"tag": tag}
+        if url := self.options.get(CONF_NOTIFY_URL):
+            data["url"] = data["clickAction"] = url  # iOS / Android: open this dashboard when tapped
         if actions:
             data["actions"] = actions
         if critical:

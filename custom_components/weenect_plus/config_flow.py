@@ -18,6 +18,7 @@ from .const import (
     CONF_HOME_MODE,
     CONF_LOW_BATTERY,
     CONF_NOTIFY_TARGETS,
+    CONF_NOTIFY_URL,
     CONF_OFFLINE_MINUTES,
     CONF_PASSWORD,
     CONF_TILE_RELAY,
@@ -125,6 +126,7 @@ class WeenectOptionsFlow(config_entries.OptionsFlow):
                 vol.Optional(CONF_NOTIFY_TARGETS, default=current[CONF_NOTIFY_TARGETS]): selector.SelectSelector(
                     selector.SelectSelectorConfig(options=phones, multiple=True, custom_value=True)
                 ),
+                vol.Optional(CONF_NOTIFY_URL, default=current[CONF_NOTIFY_URL]): selector.TextSelector(),
                 vol.Required(CONF_ESCAPE_DELAY, default=current[CONF_ESCAPE_DELAY]): _seconds(0, 300),
                 vol.Required(CONF_FALSE_ALARM, default=current[CONF_FALSE_ALARM]): _seconds(0, 300),
                 vol.Required(CONF_COUNTDOWN, default=current[CONF_COUNTDOWN]): _seconds(0, 600),

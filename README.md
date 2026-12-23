@@ -76,6 +76,7 @@ settings under *Devices & services → Weenect Plus → Configure*.
 | Setting | Default |
 |---|---|
 | Phones to notify | every phone with the HA app |
+| Dashboard to open from notifications | none (opens the app) |
 | Escape delay (time outside before a dog counts as escaped) | 15 s |
 | False-alarm check | 30 s |
 | Countdown before the alarm | 60 s |

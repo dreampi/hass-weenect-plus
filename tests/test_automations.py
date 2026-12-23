@@ -68,6 +68,7 @@ async def test_full_alarm_and_stop(hass, setup):
     await collars.outside(REX)
     await _run(hass, 2.6)  # false-alarm check (1 s) + countdown (1 s) + first ring
     assert "🚨 Rex has escaped" in _titles(notify)
+    assert "url" not in notify[0].data["data"]  # no dashboard configured
     actions = [a["action"] for a in notify[0].data["data"]["actions"]]
     assert actions == ["WEENECT_PLUS_WALK", f"WEENECT_PLUS_ALARM_NOW_{REX}"]
     v5["flashlight"].assert_awaited()
