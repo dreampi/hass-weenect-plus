@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.5
+- README screenshots are served from jsDelivr, so they also show on networks that block raw.githubusercontent.com.
+
 ## 0.1.4
 - Example dashboard (`examples/dashboard.yaml`): automation switches, one line per collar with buttons, and a map.
 
