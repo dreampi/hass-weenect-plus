@@ -86,6 +86,16 @@ settings under *Devices & services → Weenect Plus → Configure*.
 | Collar offline alert after | 5 min |
 | Low battery alert at | 20% (0 = off) |
 
+## Example dashboard
+
+[`examples/dashboard.yaml`](examples/dashboard.yaml) is a compact dog page:
+- a centred row of the automation switches (Walk mode, Battery saver, each dog's alarm), which light up when on
+- one line per collar with its status, battery and **Ring / Light / Super live / Stop ring** buttons
+- a map with the collars' recent trails
+
+Paste it in *Edit dashboard → ⋮ → Raw configuration editor*, then replace `rex` / `bella` with your collars'
+names.
+
 ## Entities (per collar)
 
 - `device_tracker`: the collar's position (Home Assistant zones decide home/away).

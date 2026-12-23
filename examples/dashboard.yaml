@@ -1,0 +1,94 @@
+# Weenect Plus example dashboard: controls row, one line per collar, and a map.
+# Paste into a dashboard: Edit dashboard → ⋮ → Raw configuration editor (replace the views, or add this one).
+# Replace "rex" / "bella" with your collars' entity names (the device name in lower case, spaces as _).
+views:
+  - title: Dogs
+    path: dogs
+    icon: mdi:paw
+    type: panel
+    cards:
+      - type: vertical-stack
+        cards:
+          # Automation switches, centred. Tap to toggle, hold for details; icons light up when on.
+          - type: glance
+            show_state: false
+            state_color: true
+            columns: 4
+            entities:
+              - entity: switch.weenect_plus_walk_mode
+                name: Walk mode
+                icon: mdi:walk
+                tap_action: {action: toggle}
+              - entity: switch.weenect_plus_battery_saver
+                name: Battery saver
+                icon: mdi:battery-heart-variant
+                tap_action: {action: toggle}
+              - entity: switch.rex_escape_alarm
+                name: Rex alarm
+                icon: mdi:alarm-light-outline
+                tap_action: {action: toggle}
+              - entity: switch.bella_escape_alarm
+                name: Bella alarm
+                icon: mdi:alarm-light-outline
+                tap_action: {action: toggle}
+          # One line per collar: status, battery and Ring / Light / Super live / Stop ring buttons.
+          - type: grid
+            columns: 2
+            square: false
+            cards:
+              -
+                type: heading
+                heading_style: subtitle
+                entities:
+                  - entity: sensor.rex_collar_status
+                    name: Rex
+                    show_icon: false
+                    state_content: [name, state]
+                  - entity: sensor.rex_battery
+                  - entity: button.rex_ring
+                    icon: mdi:bell-ring-outline
+                    show_state: false
+                    tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.rex_ring}}
+                  - entity: button.rex_flashlight
+                    icon: mdi:flashlight
+                    show_state: false
+                    tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.rex_flashlight}}
+                  - entity: button.rex_activate_super_live
+                    icon: mdi:crosshairs-gps
+                    show_state: false
+                    tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.rex_activate_super_live}}
+                  - entity: button.rex_stop_ring
+                    icon: mdi:bell-off-outline
+                    show_state: false
+                    tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.rex_stop_ring}}
+              - type: heading
+                heading_style: subtitle
+                entities:
+                  - entity: sensor.bella_collar_status
+                    name: Bella
+                    show_icon: false
+                    state_content: [name, state]
+                  - entity: sensor.bella_battery
+                  - entity: button.bella_ring
+                    icon: mdi:bell-ring-outline
+                    show_state: false
+                    tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.bella_ring}}
+                  - entity: button.bella_flashlight
+                    icon: mdi:flashlight
+                    show_state: false
+                    tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.bella_flashlight}}
+                  - entity: button.bella_activate_super_live
+                    icon: mdi:crosshairs-gps
+                    show_state: false
+                    tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.bella_activate_super_live}}
+                  - entity: button.bella_stop_ring
+                    icon: mdi:bell-off-outline
+                    show_state: false
+                    tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.bella_stop_ring}}
+          # Home Assistant's built-in map, with the collars' trails for the last 2 hours.
+          - type: map
+            entities:
+              - device_tracker.rex
+              - device_tracker.bella
+            hours_to_show: 2
+            aspect_ratio: "16:9"

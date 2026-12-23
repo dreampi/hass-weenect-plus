@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.4
+- Example dashboard (`examples/dashboard.yaml`): automation switches, one line per collar with buttons, and a map.
+
 ## 0.1.3
 - New setting: dashboard to open when a notification is tapped.
 
