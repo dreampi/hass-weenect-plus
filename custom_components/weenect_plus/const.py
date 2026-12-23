@@ -7,7 +7,7 @@ from homeassistant.const import Platform
 # Base component constants
 NAME = "Weenect Plus"
 DOMAIN = "weenect_plus"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 ATTRIBUTION = "Data provided by https://my.weenect.com/"
 REPO_URL = "https://github.com/dreampi/hass-weenect-plus"
 ISSUE_URL = f"{REPO_URL}/issues"

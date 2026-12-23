@@ -20,7 +20,10 @@ current API:
 |:---:|:---:|:---:|
 | <img src="docs/images/sensors.png" alt="Sensors: average and top speed today, collar status, distance today, Weenect zone" width="260"> | <img src="docs/images/configuration.png" alt="Controls: super live, airplane mode on Wi-Fi, flashlight, ring, vibrate, durations and update mode" width="260"> | <img src="docs/images/diagnostic.png" alt="Diagnostics: battery, charging, deep sleep, GSM strength, online, last message, subscription" width="260"> |
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
+
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=dreampi&repository=hass-weenect-plus&category=integration)
 
 ### Marketplace (recommended, Home Assistant 2026.11+)
 1. *Settings → Marketplace* (accept the community-content notice the first time).
@@ -36,6 +39,7 @@ Copy `custom_components/weenect_plus` into your `config/custom_components/` fold
 
 > Don't run this alongside the original `weenect` integration on the same account: the two would compete for
 > the same API allowance.
+<!-- ha-marketplace:exclude-end -->
 
 ## Set up your geofences first
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1
+- README: Marketplace install badge; GitHub-only install steps hidden in the Marketplace.
+
 ## 0.1.0
 First release, for the Home Assistant Marketplace (and HACS on older versions) of Weenect Plus, based on hass-weenect 5.1.x by @eifinger.
 
