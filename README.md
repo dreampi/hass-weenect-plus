@@ -16,7 +16,7 @@ current API:
 ## Installation
 
 ### HACS (recommended)
-1. HACS → ⋮ → *Custom repositories* → add `https://github.com/OWNER/hass-weenect-plus` as an **Integration**.
+1. HACS → ⋮ → *Custom repositories* → add `https://github.com/dreampi/hass-weenect-plus` as an **Integration**.
 2. Install **Weenect Plus** and restart Home Assistant.
 3. *Settings → Devices & services → Add integration → Weenect Plus*, and sign in with your Weenect account.
 

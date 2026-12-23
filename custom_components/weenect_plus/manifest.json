@@ -2,15 +2,15 @@
   "domain": "weenect_plus",
   "name": "Weenect Plus",
   "codeowners": [
-    "@OWNER"
+    "@dreampi"
   ],
   "config_flow": true,
   "dependencies": [
     "http"
   ],
-  "documentation": "https://github.com/OWNER/hass-weenect-plus",
+  "documentation": "https://github.com/dreampi/hass-weenect-plus",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/OWNER/hass-weenect-plus/issues",
+  "issue_tracker": "https://github.com/dreampi/hass-weenect-plus/issues",
   "loggers": [
     "aioweenect",
     "custom_components.weenect_plus"

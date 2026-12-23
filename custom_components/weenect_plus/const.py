@@ -9,7 +9,7 @@ NAME = "Weenect Plus"
 DOMAIN = "weenect_plus"
 VERSION = "0.1.0"
 ATTRIBUTION = "Data provided by https://my.weenect.com/"
-REPO_URL = "https://github.com/OWNER/hass-weenect-plus"
+REPO_URL = "https://github.com/dreampi/hass-weenect-plus"
 ISSUE_URL = f"{REPO_URL}/issues"
 
 PLATFORMS = [
