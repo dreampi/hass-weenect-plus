@@ -13,6 +13,12 @@ current API:
 
 > Not affiliated with Weenect. Uses the same API as Weenect's own web app.
 
+## Screenshots
+
+| Sensors | Controls | Diagnostics |
+|:---:|:---:|:---:|
+| <img src="docs/images/sensors.png" alt="Sensors: average and top speed today, collar status, distance today, Weenect zone" width="260"> | <img src="docs/images/configuration.png" alt="Controls: super live, airplane mode on Wi-Fi, flashlight, ring, vibrate, durations and update mode" width="260"> | <img src="docs/images/diagnostic.png" alt="Diagnostics: battery, charging, deep sleep, GSM strength, online, last message, subscription" width="260"> |
+
 ## Installation
 
 ### HACS (recommended)
