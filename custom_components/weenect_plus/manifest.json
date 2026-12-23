@@ -1,6 +1,10 @@
 {
   "domain": "weenect_plus",
   "name": "Weenect Plus",
+  "after_dependencies": [
+    "mobile_app",
+    "notify"
+  ],
   "codeowners": [
     "@dreampi"
   ],
@@ -18,9 +22,5 @@
   "requirements": [
     "aioweenect==1.1.7"
   ],
-  "version": "0.1.0",
-  "after_dependencies": [
-    "mobile_app",
-    "notify"
-  ]
+  "version": "0.1.0"
 }
