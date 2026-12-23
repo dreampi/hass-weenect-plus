@@ -11,7 +11,8 @@ current API:
 - **No rate-limit lockouts.** Requests are budgeted, so the account isn't blocked by Weenect's limit (HTTP 429).
 - **Built-in dog automations** that use the geofences you draw in the Weenect app. Each one has an on/off switch.
 
-> Not affiliated with Weenect. Uses the same API as Weenect's own web app.
+> Not affiliated with Weenect. Uses the same API as Weenect's own web app. Community-made: like everything in the
+> Marketplace, it is not tested or supported by Home Assistant.
 
 ## Screenshots
 
@@ -21,9 +22,13 @@ current API:
 
 ## Installation
 
-### HACS (recommended)
-1. HACS → ⋮ → *Custom repositories* → add `https://github.com/dreampi/hass-weenect-plus` as an **Integration**.
-2. Install **Weenect Plus** and restart Home Assistant.
+### Marketplace (recommended, Home Assistant 2026.11+)
+1. *Settings → Marketplace* (accept the community-content notice the first time).
+2. Search for **Weenect Plus**. If it isn't listed yet, add `https://github.com/dreampi/hass-weenect-plus` as a
+   custom repository (type **Integration**) from the Marketplace menu.
+3. Install it and restart Home Assistant.
+
+On Home Assistant older than 2026.11, add the same repository in HACS as a custom repository.
 3. *Settings → Devices & services → Add integration → Weenect Plus*, and sign in with your Weenect account.
 
 ### Manual

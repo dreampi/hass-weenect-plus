@@ -1,7 +1,7 @@
 # Changelog
 
 ## 0.1.0
-First release of Weenect Plus, based on hass-weenect 5.1.x by @eifinger.
+First release, for the Home Assistant Marketplace (and HACS on older versions) of Weenect Plus, based on hass-weenect 5.1.x by @eifinger.
 
 - Uses Weenect's v5 API, with a live event stream and a slow safety poll; request budgeting avoids HTTP 429 lockouts.
 - Built-in dog automations, each with an on/off switch: Escape Alarm, Collar Alerts, Walk Mode, Battery Saver and
